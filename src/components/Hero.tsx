@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section className="relative flex items-center justify-center min-h-screen">
       <Image
-        src="/DJI_20260502_140758_484.JPG"
+        src="/img/DJI_20260502_140758_484-1600.webp"
         alt="Tepih Servis Fino - radnik"
         fill
         priority

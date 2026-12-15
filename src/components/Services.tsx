@@ -5,7 +5,7 @@ const services = [
     title: "Pranje tepiha",
     description:
       "Tepisi su jedan od najkorišćenijih delova doma. Po njima hodamo, deca se igraju, kućni ljubimci leže, a prašina, pesak, mirisi i sitne nečistoće ulaze duboko u vlakna. Obično usisavanje uklanja samo površinski deo prljavštine. Za temeljnu higijenu potrebno je profesionalno mašinsko pranje tepiha. U Tepih Servisu Fino tepih prolazi kroz kompletan proces: otresanje, dubinsko pranje, ispiranje čistom vodom, centrifugiranje i sušenje u kontrolisanim uslovima. Na taj način uklanjamo prašinu, pesak, mrlje, neprijatne mirise i nečistoće koje se zadržavaju u dubini tepiha. Radimo pranje tepiha za Kruševac, Varvarin, Ćićevac, Paraćin i okolna mesta.",
-    image: "/IMG_2724.jpeg",
+    image: "/img/IMG_2724-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
@@ -18,7 +18,7 @@ const services = [
     title: "Pranje staza",
     description:
       "Staze se najčešće nalaze u hodnicima, ulazima, kuhinjama i prostorima kroz koje se svakodnevno mnogo prolazi. Zbog toga brzo upijaju prašinu, vlagu, mirise i tragove obuće. Radimo profesionalno pranje staza svih dimenzija, uz pažljivo tretiranje materijala, dubinsko pranje i temeljno ispiranje. Ova usluga je odličan izbor za domaćinstva, stanove, kuće, poslovne prostore, lokale, apartmane i kancelarije. Nakon pranja, staze su čistije, svežije i prijatnije za svakodnevnu upotrebu.",
-    image: "/IMG_2735.jpeg",
+    image: "/img/IMG_2735-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
@@ -31,7 +31,7 @@ const services = [
     title: "Dubinsko pranje nameštaja",
     description:
       "Nameštaj svakodnevno upija prašinu, znoj, mirise hrane, dim, dlake kućnih ljubimaca i nečistoće koje se ne vide odmah. Vremenom tapacirani nameštaj može da izgubi svežinu, promeni miris i izgleda tamnije nego ranije. Zato radimo dubinsko pranje nameštaja profesionalnom opremom koja prodire u tkaninu i izvlači nečistoće iz dubljih slojeva. Radimo: dubinsko pranje ugaonih garnitura, pranje troseda, pranje dvoseda, pranje fotelja, pranje trpezarijskih stolica, pranje dušeka i madraca, osvežavanje tapaciranog nameštaja. Dubinsko pranje nameštaja vraća osećaj svežine prostoru i produžava vek trajanja vaših garnitura, stolica i dušeka.",
-    image: "/pranje%20namestaja.png",
+    image: "/img/pranje-namestaja-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
@@ -44,7 +44,7 @@ const services = [
     title: "Dezinfekcija tepiha",
     description:
       "Pored vidljive čistoće, veoma je važna i higijena. Tepisi u sebi mogu zadržavati bakterije, alergene, prašinu, neprijatne mirise i nečistoće koje ne vidimo golim okom. Zato nudimo dezinfekciju tepiha kao dodatni tretman koji pomaže da tepih bude higijenski čistiji i prijatniji za korišćenje. Dezinfekcija tepiha se posebno preporučuje za: domove sa decom, domove sa kućnim ljubimcima, osobe sklone alergijama, tepihe koji dugo nisu profesionalno prani, tepihe koji imaju neprijatan miris, poslovne prostore i lokale. Čist tepih ne treba samo da se vidi. Treba da se oseti pod rukom, u prostoru i u mirisu doma.",
-    image: "/DJI_20260502_140742_554.JPG",
+    image: "/img/DJI_20260502_140742_554-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
@@ -57,7 +57,7 @@ const services = [
     title: "Pranje auto enterijera",
     description:
       "Auto enterijer svakodnevno trpi prašinu, fleke, vlagu, mirise, znoj i tragove korišćenja. Sedišta, patosnice, podne obloge i tekstilni delovi kabine vremenom gube svežinu i upijaju neprijatne mirise. Radimo dubinsko pranje auto enterijera, uključujući sedišta, tapacire, podne obloge, patosnice i tekstilne površine u automobilu. Ova usluga je odličan izbor ako želite da osvežite automobil, uklonite neprijatne mirise, pripremite vozilo za prodaju ili jednostavno vratite osećaj čistoće u kabini.",
-    image: "/pranjeauta.png",
+    image: "/img/pranjeauta-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}
@@ -70,7 +70,7 @@ const services = [
     title: "Preuzimanje i dostava tepiha",
     description:
       "Znamo da nošenje tepiha nije jednostavno. Tepisi su teški, nezgodni za transport i zahtevaju prostor za pravilno sušenje. Zato nudimo preuzimanje i dostavu tepiha na adresi. Vi nas pozovete, dogovorimo termin, mi dolazimo po tepih, peremo ga i vraćamo čistog i suvog. Preuzimanje i dostava dostupni su za Kruševac, Varvarin, Ćićevac, Paraćin, Bačinu i okolna mesta.",
-    image: "/IMG_2768.jpeg",
+    image: "/img/IMG_2768-1600.webp",
     icon: (
       <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8}

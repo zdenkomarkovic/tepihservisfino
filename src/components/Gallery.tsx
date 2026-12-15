@@ -4,21 +4,21 @@ import { useState, useEffect, useCallback } from "react";
 import Image from "next/image";
 
 const images = [
-  { src: "/DJI_20260502_140742_554.JPG", alt: "Tepih servis - radnik" },
-  { src: "/DJI_20260502_140746_845.JPG", alt: "Tepih servis - radionica" },
-  { src: "/DJI_20260502_140758_484.JPG", alt: "Mašinsko pranje tepiha DR-P 3000" },
-  { src: "/IMG_2724.jpeg", alt: "Pranje tepiha vodom" },
-  { src: "/IMG_2732.jpeg", alt: "Pranje tepiha" },
-  { src: "/IMG_2733.jpeg", alt: "Čišćenje tepiha" },
-  { src: "/IMG_2735.jpeg", alt: "Dubinsko pranje tepiha" },
-  { src: "/IMG_2737.jpeg", alt: "Pranje tepiha" },
-  { src: "/IMG_2745.jpeg", alt: "Tepih servis" },
-  { src: "/IMG_2752.jpeg", alt: "Pranje tepiha" },
-  { src: "/IMG_2756.jpeg", alt: "Tepih servis Fino" },
-  { src: "/IMG_2757.jpeg", alt: "Sušenje tepiha - centrifuga" },
-  { src: "/IMG_2758.jpeg", alt: "Tepih posle pranja" },
-  { src: "/IMG_2765.jpeg", alt: "Sušenje tepiha na stalku" },
-  { src: "/IMG_2768.jpeg", alt: "Tepisi na sušenju" },
+  { src: "/img/DJI_20260502_140742_554-1600.webp", alt: "Tepih servis - radnik" },
+  { src: "/img/DJI_20260502_140746_845-1600.webp", alt: "Tepih servis - radionica" },
+  { src: "/img/DJI_20260502_140758_484-1600.webp", alt: "Mašinsko pranje tepiha DR-P 3000" },
+  { src: "/img/IMG_2724-1600.webp", alt: "Pranje tepiha vodom" },
+  { src: "/img/IMG_2732-1600.webp", alt: "Pranje tepiha" },
+  { src: "/img/IMG_2733-1600.webp", alt: "Čišćenje tepiha" },
+  { src: "/img/IMG_2735-1600.webp", alt: "Dubinsko pranje tepiha" },
+  { src: "/img/IMG_2737-1600.webp", alt: "Pranje tepiha" },
+  { src: "/img/IMG_2745-1600.webp", alt: "Tepih servis" },
+  { src: "/img/IMG_2752-1600.webp", alt: "Pranje tepiha" },
+  { src: "/img/IMG_2756-1600.webp", alt: "Tepih servis Fino" },
+  { src: "/img/IMG_2757-1600.webp", alt: "Sušenje tepiha - centrifuga" },
+  { src: "/img/IMG_2758-1600.webp", alt: "Tepih posle pranja" },
+  { src: "/img/IMG_2765-1600.webp", alt: "Sušenje tepiha na stalku" },
+  { src: "/img/IMG_2768-1600.webp", alt: "Tepisi na sušenju" },
 ];
 
 export default function Gallery() {

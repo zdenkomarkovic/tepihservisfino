@@ -17,6 +17,7 @@ export default function Footer() {
               <div className="bg-white rounded-xl p-1 shrink-0">
                 <Image
                   src="/logo.jpg"
+                  unoptimized
                   alt="Tepih Servis Fino"
                   width={48}
                   height={48}

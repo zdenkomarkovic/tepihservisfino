@@ -28,6 +28,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-3 shrink-0">
           <Image
             src="/logo.jpg"
+            unoptimized
             alt="Tepih Servis Fino"
             width={40}
             height={40}

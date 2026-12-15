@@ -6,7 +6,7 @@ const steps = [
     title: "Preuzimanje tepiha",
     description:
       "Dolazimo po tepih na vašu adresu u dogovorenom terminu. Ne morate da ga nosite, pakujete u auto ili tražite prevoz.",
-    image: "/DJI_20260502_140742_554.JPG",
+    image: "/img/DJI_20260502_140742_554-1600.webp",
     imageAlt: "Preuzimanje tepiha sa adrese",
   },
   {
@@ -14,7 +14,7 @@ const steps = [
     title: "Pregled tepiha",
     description:
       "Pre pranja pregledamo tepih, materijal, stepen zaprljanosti, mrlje i eventualna oštećenja. Na osnovu toga biramo odgovarajući pristup pranju.",
-    image: "/IMG_2732.jpeg",
+    image: "/img/IMG_2732-1600.webp",
     imageAlt: "",
   },
   {
@@ -22,7 +22,7 @@ const steps = [
     title: "Otresanje prašine",
     description:
       "Pre dubinskog pranja, tepih se otresa kako bi se uklonila suva prašina, pesak, mrvice i nečistoće koje su ušle u dublje slojeve vlakana.",
-    image: "/DJI_20260502_140758_484.JPG",
+    image: "/img/DJI_20260502_140758_484-1600.webp",
     imageAlt: "Otresanje tepiha",
   },
   {
@@ -30,7 +30,7 @@ const steps = [
     title: "Dubinsko mašinsko pranje",
     description:
       "Tepih se pere profesionalnom opremom i odgovarajućim sredstvima za pranje. Cilj je da se uklone mrlje, mirisi, prašina i nečistoće iz dubine tepiha.",
-    image: "/IMG_2735.jpeg",
+    image: "/img/IMG_2735-1600.webp",
     imageAlt: "Dubinsko mašinsko pranje tepiha",
   },
   {
@@ -38,7 +38,7 @@ const steps = [
     title: "Ispiranje i centrifugiranje",
     description:
       "Nakon pranja, tepih se temeljno ispira čistom vodom. Zatim prolazi kroz centrifugu, čime se iz njega uklanja višak vode i ubrzava pravilno sušenje.",
-    image: "/IMG_2758.jpeg",
+    image: "/img/IMG_2758-1600.webp",
     imageAlt: "Ispiranje tepiha čistom vodom",
   },
   {
@@ -46,7 +46,7 @@ const steps = [
     title: "Kontrolisano sušenje",
     description:
       "Tepih se suši u kontrolisanim uslovima kako bi bio potpuno suv, svež i spreman za korišćenje. Pravilno sušenje je važno da ne bi došlo do neprijatnih mirisa od vlage.",
-    image: "/IMG_2765.jpeg",
+    image: "/img/IMG_2765-1600.webp",
     imageAlt: "Sušenje tepiha na stalku",
   },
   {
@@ -54,7 +54,7 @@ const steps = [
     title: "Dostava na adresu",
     description:
       "Kada je tepih čist i suv, vraćamo ga na vašu adresu u dogovorenom terminu.",
-    image: "/IMG_2768.jpeg",
+    image: "/img/IMG_2768-1600.webp",
     imageAlt: "Dostava čistog tepiha",
   },
 ];
